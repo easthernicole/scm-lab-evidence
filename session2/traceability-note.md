@@ -16,19 +16,23 @@ issue-1-traceability-template
 
 \## Pull Request
 
-To be completed after creating the pull request.
+PR #2: https://github.com/easthernicole/scm-lab-evidence/pull/2
 
 
 
 \## Review
 
-To be completed after the review.
+Reviewed the traceability note template. The required sections were present. Review comments were submitted successfully.
 
 
 
 \## Merge Result
 
-To be completed after merging the pull request.
+Successfully merged into main using a merge commit.
+
+
+
+Merge commit ID: cf67711
 
 
 
